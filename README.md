@@ -5,11 +5,16 @@ Grid Sentinel AI N1 explores how a crisis team could bring **weather context, mo
 
 The project is designed around a shared operating picture: help people understand what the system is estimating, which inputs support that estimate, what remains uncertain, and which actions may warrant human review. The current implementation uses power-grid preparedness as its pilot domain.
 
+## Project ownership and authority
+
+**Project owner and final decision-maker: Anmol Verma.** Project-level direction, priorities, and approvals are assigned to Anmol Verma. This documents project ownership only; it does not change GitHub repository, application, database, or hosting permissions.
+
 > [!IMPORTANT]
 > **Prototype, not an operational grid-control system.** This repository does not receive verified live SCADA/PMU telemetry, issue dispatch commands, provide calibrated blackout probabilities, cryptographically verify evidence with blockchain, or connect to real government-agency systems. Weather data may be provider-derived, while many grid metrics and scenarios are model estimates or synthetic fixtures. Treat every result according to its source label and limitations.
 
 ## Contents
 
+- [Project ownership and authority](#project-ownership-and-authority)
 - [What it does](#what-it-does)
 - [System architecture](#system-architecture)
 - [Data and trust boundaries](#data-and-trust-boundaries)
@@ -423,6 +428,7 @@ Some optional data fixtures are local development assets and may not be present 
 ## Further reading
 
 ### Project documentation
+- [Project Guide](docs/PROJECT_GUIDE.md) — feature tour, routes, architecture, data boundaries, and local workflows.
 - [Crisis Operating Picture Audit](docs/CRISIS_OPERATING_PICTURE_AUDIT.md) — metric glossary, evidence categories, source boundaries and coverage audit.
 - [Judge Runbook](docs/JUDGE_RUNBOOK.md) — recommended demonstration sequence and claim checklist.
 - [Pre-crisis SMS and alert setup](docs/PRE_CRISIS_SMS_SETUP.md) — Auth, operator allowlist, alert history, response actions and provider setup.
